@@ -1,6 +1,5 @@
 fastapi
-uvicorn
-python-jose[cryptography]
-passlib[bcrypt]
-python-multipart
+uvicorn[standard]
 pydantic
+python-jose[cryptography]
+python-multipart

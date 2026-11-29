@@ -1,0 +1,12 @@
+{
+  "modelo_seleccionado": "Regresión Logística",
+  "umbral_confianza": 0.22,
+  "total_registros": 525,
+  "num_intenciones": 15,
+  "metricas_test": {
+    "accuracy": 0.9714,
+    "precision_macro": 0.98,
+    "recall_macro": 0.9714,
+    "f1_macro": 0.972
+  }
+}

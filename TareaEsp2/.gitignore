@@ -1,0 +1,16 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Caché de Python y Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Streamlit local
+.streamlit/secrets.toml
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
